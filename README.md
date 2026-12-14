@@ -18,7 +18,7 @@
 
 ---
 
-## 👨‍💻 ABOUT ME
+## 👨‍💻 ABOUT MEA
 
 Hey! I'm **Nikkolai Acosta**, an Information Systems student at **De La Salle–College of Saint Benilde**.
 
