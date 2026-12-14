@@ -1,158 +1,270 @@
-👨‍💻 About Me
-Hey! I'm Nikkolai Acosta, an Information Systems student at De La Salle–College of Saint Benilde. I'm interested in software development, application development, backend systems, databases, and technology.
+\<!-- NIKKOLAI ACOSTA | GITHUB PROFILE -->
 
-I'm a college student continuously learning new skills to become a better programmer. I enjoy exploring how systems work, solving coding problems, debugging, and turning ideas into functional applications. Every project is an opportunity to learn something new and improve my development skills.
-	
-🎓 Education	Information Systems — De La Salle–College of Saint Benilde
-💻 Main interests	Software development, backend development, databases, system design
-🚀 Current focus	Improving programming fundamentals and building practical applications
-🎯 Long-term goal	Become a skilled and well-rounded IT professional
+\<div align="center">
 
+\<img width="100%" src="[https://capsule-render.vercel.app/api?type=waving&color=0:050B18,50:102B50,100:00C6FF&height=220&section=header&text=NIKKOLAI%20ACOSTA&fontSize=48&fontColor=FFFFFF&fontAlignY=38&desc=INFORMATION%20SYSTEMS%20STUDENT%20%7C%20ASPIRING%20SOFTWARE%20DEVELOPER&descSize=14&descAlignY=60](https://capsule-render.vercel.app/api?type=waving\&color=0:050B18,50:102B50,100:00C6FF\&height=220\&section=header\&text=NIKKOLAI%20ACOSTA\&fontSize=48\&fontColor=FFFFFF\&fontAlignY=38\&desc=INFORMATION%20SYSTEMS%20STUDENT%20%7C%20ASPIRING%20SOFTWARE%20DEVELOPER\&descSize=14\&descAlignY=60)" />
 
-🛠️ Tech Stack & Tools
-<div align="center">LANGUAGES
-<img src="https://skillicons.dev/icons?i=python,cs,js,html,css" alt="Python, C Sharp, JavaScript, HTML and CSS" />
-FRAMEWORKS & LIBRARIES
-<img src="https://skillicons.dev/icons?i=dotnet,nodejs,express,react" alt=".NET, Node.js, Express and React" />
-DATABASES & DEVELOPER TOOLS
-<img src="https://skillicons.dev/icons?i=sqlite,mysql,git,github,vscode,visualstudio" alt="SQLite, MySQL, Git, GitHub, VS Code and Visual Studio" /></div>Area	Technologies I've used or explored
-Programming	Python · C# · JavaScript · SQL · HTML · CSS
-Web & backend	Node.js · Express.js · ASP.NET MVC · .NET · React · Vite
-Python libraries	Tkinter · NumPy · Matplotlib
-Databases & ORM	SQLite · Microsoft SQL Server · Sequelize · Entity Framework Core
-Testing & API tools	Pytest · Bruno
-Developer tools	Visual Studio · VS Code · Git · GitHub · SQL Server Management Studio
-Design & analysis	Figma · UML · Use Case Diagrams · Data Flow Diagrams
+\<img src="[https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=3000&pause=1000&color=00C6FF&center=true&vCenter=true&width=600&lines=Welcome+to+my+GitHub!;Learning+%7C+Building+%7C+Improving;Turning+ideas+into+applications](https://readme-typing-svg.demolab.com?font=JetBrains+Mono\&weight=600\&size=19\&duration=3000\&pause=1000\&color=00C6FF\&center=true\&vCenter=true\&width=600\&lines=Welcome+to+my+GitHub!;Learning+%7C+Building+%7C+Improving;Turning+ideas+into+applications)" />
 
+\<br/>
 
-<sub>These technologies reflect my coursework and hands-on learning experience. This list represents tools I've used or explored, not a claim of professional mastery.</sub>
-🚀 Project Portfolio
-A collection of academic projects, programming exercises, and system concepts from my Information Systems journey. I've labeled group work, coursework, proposals, and forked projects clearly.
-<table>
-<tr>
-<td width="50%" valign="top">01 · Numerical Root Finder
-Python · Tkinter · NumPy · Matplotlib · Pytest
+\<a href="[https://github.com/nikkolaiacosta](https://github.com/nikkolaiacosta)"> \<img src="[https://img.shields.io/badge/GitHub-Nikkolai%20Acosta-101827?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-Nikkolai%20Acosta-101827?style=for-the-badge\&logo=github\&logoColor=white)"/> \</a> \<a href="[https://github.com/nikkolaiacosta?tab=repositories](https://github.com/nikkolaiacosta?tab=repositories)"> \<img src="[https://img.shields.io/badge/PROJECTS-00AEEF?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/PROJECTS-00AEEF?style=for-the-badge\&logo=github\&logoColor=white)"/> \</a> \<a href="[https://github.com/nikkolaiacosta](https://github.com/nikkolaiacosta)"> \<img src="[https://komarev.com/ghpvc/?username=nikkolaiacosta&style=for-the-badge&color=0077B6&label=PROFILE+VIEWS](https://komarev.com/ghpvc/?username=nikkolaiacosta\&style=for-the-badge\&color=0077B6\&label=PROFILE+VIEWS)"/> \</a>
 
-A desktop application that approximates roots of cubic equations using the Bisection Method.
-- Iterative numerical algorithm and stopping criteria
-- Equation input validation
-- Graph and root visualization
-- Modular code and automated tests
-Type: Group 5 Final Project
+\<br/>\<br/>
 
-View GitHub Repository
-</td>
-<td width="50%" valign="top">02 · E-Commerce System
-C# · Data Structures · Unit Testing
+`ABOUT` • `TECH STACK` • `PROJECTS` • `ACTIVITY` • `GOALS`
 
-A coursework system demonstrating how data structures can support basic online-shopping workflows.
-- Product catalog and shopping cart
-- Queue-based order processing
-- Stack-based return history
-- Custom data structures and tests
-Type: Coursework Project
+\</div>
 
-View E-Commerce System
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">03 · Course Enrollment System
-C# · OOP · ArrayList · Singly Linked List
+---
 
-A console-based enrollment system concept for managing students, course capacity, and waitlists.
-- Custom MyArrayList<T> implementation
-- Custom MyLinkedList<T> implementation
-- Student roster and enrollment management
-- Capacity checks and overflow waitlist
-Type: Coursework Project
+## 👨‍💻 ABOUT ME
 
-Repository link not yet added.
-</td>
-<td width="50%" valign="top">04 · Airport API
-Node.js · Express.js · SQLite · Bruno
+Hey! I'm **Nikkolai Acosta**, an Information Systems student at **De La Salle–College of Saint Benilde**.
 
-A backend API assignment focused on REST endpoints and database connectivity.
-- Express server and API routes
-- Request and response handling
-- SQLite database integration
-- Endpoint testing using Bruno
-Type: Coursework Project
+I'm passionate about technology, software development, and creating useful applications. I enjoy exploring different programming languages, working with databases, developing backend systems, and solving technical challenges.
 
-Repository link not yet added.
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">05 · PapaMove
-Node.js · Express.js · Sequelize · SQLite · JWT
+I'm continuously improving my skills through academic projects, hands-on experience, and independent learning.
 
-A backend development project for practicing server-side structure, data models, and authentication.
-- Backend routes and server setup
-- Sequelize models with SQLite
+- 🎓 Information Systems Student
+- 💻 Aspiring Software Developer
+- 🌐 Interested in Web & Application Development
+- 🗄️ Exploring Backend Systems & Database Management
+- 🚀 Always learning new technologies and improving my skills
+
+**My mindset:** Learn something new, build something useful, and improve every day.
+
+---
+
+## ⚡ TECH STACK
+
+\<div align="center">
+
+### Programming Languages
+
+\<img src="[https://skillicons.dev/icons?i=python,cs,js,html,css](https://skillicons.dev/icons?i=python,cs,js,html,css)" />
+
+### Frameworks & Libraries
+
+\<img src="[https://skillicons.dev/icons?i=dotnet,nodejs,express,react,tailwind](https://skillicons.dev/icons?i=dotnet,nodejs,express,react,tailwind)" />
+
+### Databases
+
+\<img src="[https://skillicons.dev/icons?i=sqlite,mysql](https://skillicons.dev/icons?i=sqlite,mysql)" />
+
+### Development Tools
+
+\<img src="[https://skillicons.dev/icons?i=vscode,visualstudio,git,github,figma](https://skillicons.dev/icons?i=vscode,visualstudio,git,github,figma)" />
+
+\</div>
+
+| Category        | Tools                            |
+| --------------- | -------------------------------- |
+| Programming     | Python, C#, JavaScript, SQL      |
+| Backend         | Node.js, Express.js, ASP.NET MVC |
+| Frontend        | HTML, CSS, React                 |
+| Databases       | SQLite, Microsoft SQL Server     |
+| Libraries       | Tkinter, NumPy, Matplotlib       |
+| Testing         | Pytest, Bruno                    |
+| Development     | VS Code, Visual Studio, SSMS     |
+| Version Control | Git, GitHub                      |
+| Design          | Figma, UML                       |
+
+---
+
+## 🚀 FEATURED PROJECTS
+
+My selected academic, group, and development projects.
+
+\<table>
+\<tr>
+\<td width="50%" valign="top">
+
+### 🧮 Numerical Root Finder
+
+**Python · Tkinter · NumPy · Matplotlib**
+
+A desktop application that calculates approximate roots of cubic equations using the Bisection Method.
+
+- Numerical computation
+- Input validation
+- Graph visualization
+- Automated testing
+
+[↗ View Repository](https://github.com/basty123651/GROUP-5-FINALS)
+
+\<sub>GROUP PROJECT\</sub>
+
+\</td>
+\<td width="50%" valign="top">
+
+### 🛒 E-Commerce System
+
+**C# · Data Structures**
+
+A coursework application exploring data structures in e-commerce operations.
+
+- Product catalog
+- Shopping cart
+- Order processing
+- Return history
+
+[↗ View Repository](https://github.com/nikkolaiacosta/DSTALGO_Finals_2526_3T/tree/main/ECommerceSystem)
+
+\<sub>COURSEWORK\</sub>
+
+\</td>
+\</tr>
+\<tr>
+\<td width="50%" valign="top">
+
+### 🎓 Course Enrollment System
+
+**C# · OOP · Data Structures**
+
+A system concept for managing student enrollment and course capacity.
+
+- Custom ArrayList
+- Singly Linked List
+- Student roster
+- Waitlist management
+
+\<sub>COURSEWORK\</sub>
+
+\</td>
+\<td width="50%" valign="top">
+
+### ✈️ Airport API
+
+**Node.js · Express · SQLite**
+
+A backend project exploring API development and database connectivity.
+
+- REST API endpoints
+- Server configuration
+- Database integration
+- Bruno testing
+
+\<sub>COURSEWORK\</sub>
+
+\</td>
+\</tr>
+\<tr>
+\<td width="50%" valign="top">
+
+### 📦 PapaMove
+
+**Node.js · Express · Sequelize · SQLite · JWT**
+
+A backend development project.
+
+- Server-side development
+- Database models
 - JWT authentication concepts
 - Environment configuration
-Type: Academic Development Project
 
-Repository link not yet added.
-</td>
-<td width="50%" valign="top">06 · ASP.NET MVC CRUD Application
-C# · ASP.NET MVC · Entity Framework Core · SQL Server
+\<sub>ACADEMIC PROJECT\</sub>
 
-A database-driven web application exercise using the Model–View–Controller pattern.
-- Create, read, update, and delete operations
-- Models, controllers, and DbContext
-- Entity Framework Core integration
-- SQL Server connection configuration
-Type: Coursework / Development Practice
+\</td>
+\<td width="50%" valign="top">
 
-Repository link not yet added.
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">07 · InsureWise — Smart Insurance Quote System
-Information Systems · Requirements Analysis · System Design
+### 💻 ASP.NET MVC CRUD
 
-A proposed system concept to help users estimate insurance premiums and compare coverage options.
-- Insurance premium calculator concept
-- Coverage comparison features
+**C# · ASP.NET MVC · EF Core · SQL Server**
+
+A database-driven web application exercise.
+
+- Create, Read, Update, Delete
+- Models and controllers
+- Database connections
+- Entity Framework Core
+
+\<sub>COURSEWORK\</sub>
+
+\</td>
+\</tr>
+\<tr>
+\<td width="50%" valign="top">
+
+### 🛡️ InsureWise
+
+**System Analysis · System Design**
+
+A proposed smart insurance quote system.
+
+- Premium calculator concept
+- Coverage comparison
 - Quote generation workflow
-- Requirements and feature planning
-Type: Project Proposal — design concept, not a completed product
-</td>
-<td width="50%" valign="top">08 · Valentine's React Website
-React · Vite · JavaScript · Tailwind CSS
+- Requirements planning
 
-A forked front-end project used to explore React components, Vite tooling, and interactive web interfaces.
-- React component structure
-- Front-end styling and layout
-- Interactive interface exploration
-Type: Forked Learning Project
+\<sub>PROJECT PROPOSAL\</sub>
 
-View My Fork · Original by xeven777
-</td>
-</tr>
-</table>📚 Other Academic & Technical Experience
-Beyond the projects above, my Information Systems coursework has introduced me to:
-- Systems analysis: requirements gathering, user stories, process analysis, and root-cause analysis.
-- System design: UML, use-case diagrams, Data Flow Diagrams, and high-fidelity interface planning.
-- Database management: relational database concepts, SQL queries, data modeling, and database connections.
-- Software development: modular programming, object-oriented programming, CRUD operations, debugging, and testing.
-- Collaboration: Git, GitHub, group projects, technical documentation, and project presentations.
-🎯 What I'm Working Toward
-- Strengthen my Python, C#, and JavaScript programming fundamentals.
-- Build complete applications from planning to implementation and testing.
-- Improve backend development, API design, and database management.
-- Write cleaner, more maintainable code.
-- Keep documenting projects and learning new technologies.
-🎮 Beyond the Keyboard
-Technology isn't my only interest. Outside programming, I enjoy:
-- 🏸 Badminton — a sport I've enjoyed for years.
-- 🎮 Gaming — especially Call of Duty: Mobile.
-- ✏️ Drawing — practicing creativity and visual ideas.
-- 🍳 Cooking — learning and trying different dishes.
-- 🍿 Anime & manga — stories, characters, and art styles.
-📊 GitHub Stats
-<div align="center"><img height="170" src="https://github-readme-stats.vercel.app/api?username=nikkolaiacosta&show_icons=true&hide_border=true&bg_color=0B1424&title_color=38BDF8&icon_color=38BDF8&text_color=D7E6F5&rank_icon=github" alt="Nikkolai's GitHub statistics" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=nikkolaiacosta&layout=compact&hide_border=true&bg_color=0B1424&title_color=38BDF8&text_color=D7E6F5" alt="Most used programming languages" />
-<img src="https://github-readme-streak-stats.herokuapp.com?user=nikkolaiacosta&hide_border=true&background=0B1424&ring=38BDF8&fire=22D3EE&currStreakLabel=38BDF8&sideLabels=D7E6F5&dates=94A3B8" alt="GitHub contribution streak" /></div><div align="center">Thanks for stopping by!
-Still learning. Still building. Always improving.
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00B4D8,55:102A43,100:070B18&height=100&section=footer" width="100%" alt="Profile footer" /></div>
+\</td>
+\<td width="50%" valign="top">
+
+### ❤️ Valentine's React Website
+
+**React · Vite · JavaScript · Tailwind**
+
+A forked project used to explore frontend development.
+
+- React components
+- Interactive interfaces
+- Frontend experimentation
+
+[↗ View My Fork](https://github.com/nikkolaiacosta/valentine)
+
+\<sub>FORKED LEARNING PROJECT\</sub>
+
+\</td>
+\</tr>
+\</table>
+
+---
+
+## 📊 GITHUB ANALYTICS
+
+\<div align="center">
+
+\<img width="49%" src="[https://github-readme-stats.vercel.app/api?username=nikkolaiacosta&show_icons=true&hide_border=true&bg_color=07111F&title_color=00C6FF&icon_color=00C6FF&text_color=FFFFFF&rank_icon=github](https://github-readme-stats.vercel.app/api?username=nikkolaiacosta\&show_icons=true\&hide_border=true\&bg_color=07111F\&title_color=00C6FF\&icon_color=00C6FF\&text_color=FFFFFF\&rank_icon=github)" />
+
+\<img width="49%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=nikkolaiacosta&layout=compact&hide_border=true&bg_color=07111F&title_color=00C6FF&text_color=FFFFFF](https://github-readme-stats.vercel.app/api/top-langs/?username=nikkolaiacosta\&layout=compact\&hide_border=true\&bg_color=07111F\&title_color=00C6FF\&text_color=FFFFFF)" />
+
+\<br/>\<br/>
+
+\<img width="90%" src="[https://github-readme-streak-stats.herokuapp.com/?user=nikkolaiacosta&theme=transparent&hide_border=true&ring=00C6FF&fire=00C6FF&currStreakLabel=00C6FF](https://github-readme-streak-stats.herokuapp.com/?user=nikkolaiacosta\&theme=transparent\&hide_border=true\&ring=00C6FF\&fire=00C6FF\&currStreakLabel=00C6FF)" />
+
+\</div>
+
+---
+
+## 🎯 CURRENT GOALS
+
+- Improve my programming fundamentals.
+- Develop more complete applications.
+- Strengthen backend and database development.
+- Learn new frameworks and technologies.
+- Build a stronger portfolio of projects.
+- Become a more independent and capable developer.
+
+---
+
+## 🎮 BEYOND THE KEYBOARD
+
+When I'm not coding, I enjoy:
+
+🏸 Badminton · 🎨 Drawing · 🍳 Cooking · 🎌 Anime & Manga · 🎮 Gaming
+
+---
+
+\<div align="center">
+
+\<img width="100%" src="[https://capsule-render.vercel.app/api?type=waving&color=0:00C6FF,50:102B50,100:050B18&height=120&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:00C6FF,50:102B50,100:050B18\&height=120\&section=footer)"/>
+
+### THANKS FOR VISITING MY PROFILE!
+
+**LEARN. BUILD. EXPERIMENT. IMPROVE.**
+
+\<sub>© Nikkolai Acosta · Always a work in progress.\</sub>
+
+\</div>
