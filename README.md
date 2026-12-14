@@ -1,110 +1,109 @@
-<!--
-  Nikkolai Acosta | GitHub Profile README
-  Replace the contents of nikkolaiacosta/nikkolaiacosta/README.md with this file.
---><div align="center"><img src="https://capsule-render.vercel.app/api?type=waving&color=0:07111F,45:123C69,100:22D3EE&height=185&section=header&text=NIKKOLAI%20ACOSTA&fontSize=42&fontColor=FFFFFF&fontAlignY=36&desc=INFORMATION%20SYSTEMS%20STUDENT%20%7C%20ASPIRING%20SOFTWARE%20DEVELOPER&descAlignY=60&descSize=13" width="100%" alt="Nikkolai Acosta developer profile header" /><a href="https://github.com/nikkolaiacosta"><img src="https://img.shields.io/badge/GitHub-nikkolaiacosta-111827?style=for-the-badge&logo=github&logoColor=white" alt="GitHub profile" /></a>
-<a href="https://github.com/nikkolaiacosta?tab=repositories"><img src="https://img.shields.io/badge/Repositories-Explore-155E75?style=for-the-badge&logo=git&logoColor=white" alt="Repositories" /></a>
-<a href="https://github.com/nikkolaiacosta?tab=projects"><img src="https://img.shields.io/badge/Focus-Application%20Development-1D4ED8?style=for-the-badge&logo=visualstudiocode&logoColor=white" alt="Application development" /></a>
+<div align="center">Hi, I'm Nikkolai Acosta
+Information Systems Student · Aspiring Software Developer
 
-Learning by building, experimenting, and improving one project at a time.
-</div>👋 About Me
-I'm Nikkolai Acosta, an Information Systems student at De La Salle–College of Saint Benilde with an interest in software development, application development, backend systems, and databases.
+I’m a college student at De La Salle–College of Saint Benilde interested in application development, backend systems, databases, and software design. I use coursework and hands-on projects to strengthen my programming skills, understand how systems work, and learn how to build useful applications.
 
-I use class projects and hands-on practice to explore how software is planned, built, tested, and improved. I'm still developing my skills, and I enjoy learning new tools, solving programming problems, debugging, and turning ideas into working applications.
+GitHub · Repositories · Projects
+<img src="https://img.shields.io/badge/FOCUS-Application%20Development-123C69?style=flat-square" alt="Application Development" />
+<img src="https://img.shields.io/badge/STATUS-Always%20Learning-155E75?style=flat-square" alt="Always Learning" /></div>About Me
 	
-Course	Information Systems
-School	De La Salle–College of Saint Benilde
-Main interests	Application development · Backend development · Databases · System design
-Current goal	Become a more capable and well-rounded software developer
-🧰 Technologies & Tools
-<div align="center">PROGRAMMING LANGUAGES
-<img src="https://skillicons.dev/icons?i=python,cs,js,html,css" alt="Python, C Sharp, JavaScript, HTML and CSS" />
-FRAMEWORKS & LIBRARIES
-<img src="https://skillicons.dev/icons?i=dotnet,nodejs,express" alt=".NET, Node.js and Express" />
-DATABASES & DEVELOPMENT TOOLS
-<img src="https://skillicons.dev/icons?i=sqlite,mysql,vscode,visualstudio,git,github" alt="SQLite, MySQL, VS Code, Visual Studio, Git and GitHub" /></div>Area	Tools and technologies I've used or explored
+Education	Information Systems, De La Salle–College of Saint Benilde
+Interests	Software development, backend development, databases, and system design
+Currently improving	Python, C#, JavaScript, SQL, and software development practices
+Outside coding	Badminton, drawing, cooking, anime, manga, and Call of Duty Mobile
+I’m still developing as a programmer. I value understanding the logic behind a solution, learning from debugging, and improving a project through testing and iteration.
+Technologies & Tools
+<div align="center">Programming languages
+<img src="https://skillicons.dev/icons?i=python,cs,js,html,css" alt="Python, C Sharp, JavaScript, HTML, CSS" />
+Frameworks & libraries
+<img src="https://skillicons.dev/icons?i=dotnet,nodejs,express,react" alt=".NET, Node.js, Express, React" />
+Databases & developer tools
+<img src="https://skillicons.dev/icons?i=sqlite,mysql,vscode,visualstudio,git,github" alt="SQLite, MySQL, VS Code, Visual Studio, Git, GitHub" /></div>Area	Technologies and tools I've used or explored
 Programming	Python, C#, JavaScript, HTML, CSS, SQL
-Web & backend	Node.js, Express.js, ASP.NET MVC, .NET
-Python libraries	Tkinter, NumPy, Matplotlib
-Data & databases	SQLite, Microsoft SQL Server, Sequelize, Entity Framework Core
+Python	Tkinter, NumPy, Matplotlib, Pytest
+Backend & web	Node.js, Express.js, ASP.NET MVC, .NET, React, Vite
+Databases	SQLite, Microsoft SQL Server, Sequelize, Entity Framework Core
 Testing & API tools	Pytest, Bruno
-Developer tools	Visual Studio, Visual Studio Code, Git, GitHub, SQL Server Management Studio
-Design & analysis	Figma, UML, Use Case Diagrams, Data Flow Diagrams
-<sub>These reflect technologies I have worked with or explored through coursework and projects. They are not intended to imply expert-level proficiency in every tool.</sub>
-🚀 Projects & Academic Work
-A selection of the applications, programming assignments, and system concepts I've worked on during my studies. The labels distinguish team projects, coursework, and proposals.
+Development tools	Visual Studio, Visual Studio Code, Git, GitHub, SQL Server Management Studio
+Analysis & design	Figma, UML, Use Case Diagrams, Data Flow Diagrams
+<sub>These are technologies I've used or explored in coursework and personal practice; the list does not imply professional-level proficiency in every tool.</sub>
+Projects & Academic Work
+A selection of projects and technical work from my Information Systems studies. Each entry identifies whether it is a group project, coursework, proposal, or forked learning project.
 <table>
   <tr>
     <td width="50%" valign="top">
       <h3>01 · Numerical Root Finder</h3>
       <p><strong>Python · Tkinter · NumPy · Matplotlib · Pytest</strong></p>
-      <p>A desktop application that approximates the roots of cubic equations using the <strong>Bisection Method</strong>.</p>
+      <p>A desktop application that approximates roots of cubic equations using the <strong>Bisection Method</strong>.</p>
       <ul>
-        <li>Bisection algorithm and iteration logic</li>
-        <li>Input validation and stopping criteria</li>
-        <li>Graph and root visualization</li>
-        <li>Modular code and automated tests</li>
+        <li>Equation input and validation</li>
+        <li>Iterative bisection algorithm</li>
+        <li>Stopping criteria and root approximation</li>
+        <li>Graph visualization and automated tests</li>
       </ul>
       <p><sub>GROUP FINAL PROJECT</sub></p>
-      <a href="https://github.com/basty123651/GROUP-5-FINALS">View Group 5 repository →</a>
+      <p><a href="https://github.com/basty123651/GROUP-5-FINALS">View group repository</a> · <em>Project source is not currently available in that repository for download.</em></p>
     </td>
     <td width="50%" valign="top">
       <h3>02 · E-Commerce System</h3>
-      <p><strong>C# · Data Structures · Unit Testing</strong></p>
-      <p>A coursework application exploring how custom data structures can support common e-commerce workflows.</p>
+      <p><strong>C# · .NET · Data Structures · Unit Testing</strong></p>
+      <p>A coursework application using custom data structures to support e-commerce workflows.</p>
       <ul>
         <li>Product catalog and shopping cart</li>
         <li>Order processing queue</li>
         <li>Return history stack</li>
-        <li>Custom data structures and tests</li>
+        <li>Custom ArrayList, Queue, Stack, and Linked List</li>
       </ul>
-      <p><sub>COURSEWORK PROJECT</sub></p>
-      <a href="https://github.com/nikkolaiacosta/DSTALGO_Finals_2526_3T/tree/main/ECommerceSystem">View E-Commerce System →</a>
+      <p><sub>COURSEWORK PROJECT · SOURCE AVAILABLE</sub></p>
+      <p><a href="https://github.com/nikkolaiacosta/DSTALGO_Finals_2526_3T/tree/main/ECommerceSystem">View source</a> · <a href="https://github.com/nikkolaiacosta/DSTALGO_Finals_2526_3T/archive/refs/heads/main.zip">Download repository ZIP</a></p>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
       <h3>03 · Course Enrollment System</h3>
-      <p><strong>C# · OOP · ArrayList · Linked List</strong></p>
-      <p>A data structures assignment focused on organizing student enrollment and managing course capacity.</p>
+      <p><strong>C# · OOP · Data Structures · Unit Testing</strong></p>
+      <p>A coursework system focused on student registration, course capacity, and enrollment workflows.</p>
       <ul>
-        <li>Custom ArrayList implementation</li>
-        <li>Singly linked list implementation</li>
-        <li>Student roster management</li>
-        <li>Enrollment limits and waitlist logic</li>
+        <li>Custom ArrayList, Queue, Stack, and Singly Linked List</li>
+        <li>Student registry and course curriculum</li>
+        <li>Admissions and enrollment workflow components</li>
+        <li>Unit tests for custom data structures</li>
       </ul>
-      <p><sub>COURSEWORK PROJECT</sub></p>
-      <p><em>Repository link not currently published.</em></p>
+      <p><sub>COURSEWORK PROJECT · SOURCE AVAILABLE</sub></p>
+      <p><a href="https://github.com/nikkolaiacosta/DSTALGO_Finals_2526_3T/tree/main/EnrollmentSystem">View source</a> · <a href="https://github.com/nikkolaiacosta/DSTALGO_Finals_2526_3T/archive/refs/heads/main.zip">Download repository ZIP</a></p>
     </td>
     <td width="50%" valign="top">
       <h3>04 · Airport API</h3>
       <p><strong>Node.js · Express.js · SQLite · Bruno</strong></p>
-      <p>A backend development assignment exploring REST API design and database connectivity.</p>
+      <p>A backend coursework project exploring REST API structure and database connectivity.</p>
       <ul>
-        <li>Express server and API routes</li>
+        <li>Express server and route organization</li>
         <li>Request and response handling</li>
         <li>SQLite database integration</li>
         <li>Endpoint testing with Bruno</li>
       </ul>
       <p><sub>COURSEWORK PROJECT</sub></p>
+      <p><em>Source code is not currently published in my GitHub repositories.</em></p>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
       <h3>05 · PapaMove</h3>
       <p><strong>Node.js · Express.js · Sequelize · SQLite · JWT</strong></p>
-      <p>A backend project for practicing server-side application structure, data models, and authentication concepts.</p>
+      <p>A backend development project for practicing server-side structure, data models, and authentication concepts.</p>
       <ul>
         <li>Backend routes and server setup</li>
-        <li>Sequelize models and SQLite</li>
+        <li>Sequelize models and SQLite database</li>
         <li>JWT authentication concepts</li>
         <li>Environment configuration</li>
       </ul>
       <p><sub>ACADEMIC DEVELOPMENT PROJECT</sub></p>
+      <p><em>Source code is not currently published in my GitHub repositories.</em></p>
     </td>
     <td width="50%" valign="top">
       <h3>06 · ASP.NET MVC CRUD Application</h3>
-      <p><strong>C# · ASP.NET MVC · EF Core · SQL Server</strong></p>
-      <p>A web application exercise focused on the MVC pattern and database-backed record management.</p>
+      <p><strong>C# · ASP.NET MVC · Entity Framework Core · SQL Server</strong></p>
+      <p>A web application exercise focused on MVC structure and database-backed record management.</p>
       <ul>
         <li>Create, read, update, and delete operations</li>
         <li>Models, controllers, and DbContext</li>
@@ -112,44 +111,43 @@ A selection of the applications, programming assignments, and system concepts I'
         <li>SQL Server connectivity</li>
       </ul>
       <p><sub>COURSEWORK / DEVELOPMENT PRACTICE</sub></p>
+      <p><em>Source code is not currently published in my GitHub repositories.</em></p>
     </td>
   </tr>
   <tr>
-    <td colspan="2" valign="top">
+    <td width="50%" valign="top">
       <h3>07 · InsureWise — Smart Insurance Quote System</h3>
       <p><strong>Information Systems · Requirements Analysis · System Design</strong></p>
       <p>A proposed system concept intended to help users estimate insurance premiums and compare coverage options.</p>
       <ul>
         <li>Proposed insurance premium calculator</li>
-        <li>Coverage comparison and quote generation concepts</li>
+        <li>Coverage comparison and quote-generation concepts</li>
         <li>Requirements planning and feature definition</li>
       </ul>
-      <p><sub>PROJECT PROPOSAL — DESIGN CONCEPT, NOT A COMPLETED PRODUCT</sub></p>
+      <p><sub>PROJECT PROPOSAL — NOT A COMPLETED APPLICATION</sub></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>08 · Valentine's React Website</h3>
+      <p><strong>React · Vite · JavaScript</strong></p>
+      <p>A forked front-end learning project used to explore React components, Vite tooling, and interactive web interfaces. The original project was created by <a href="https://github.com/xeven777">Anish (@xeven777)</a>; this repository is a fork, not an original project authored by me.</p>
+      <p><sub>FORKED LEARNING PROJECT</sub></p>
+      <p><a href="https://github.com/nikkolaiacosta/valentine">View fork</a> · <a href="https://github.com/nikkolaiacosta/valentine/archive/refs/heads/main.zip">Download ZIP</a></p>
     </td>
   </tr>
-</table>08 · Valentine's React Website — Forked Learning Project
-React · Vite · JavaScript · Tailwind CSS
-
-A forked front-end project I keep as a reference for exploring React components, Vite tooling, and interactive web interfaces. The original project was created by Anish (@xeven777); this is a fork, not an original application authored by me.
-
-View my fork · <sub>FORKED PROJECT / FRONT-END EXPLORATION</sub>
-📚 Other Areas I've Worked On
-Alongside application projects, my Information Systems coursework has introduced me to:
-- Systems analysis: requirements gathering, user stories, process analysis, and root-cause analysis.
+</table>Other Academic & Technical Experience
+- Systems analysis: requirements, user stories, process analysis, and root-cause analysis.
 - System design: UML, use-case diagrams, Data Flow Diagrams, and high-fidelity interface planning.
-- Database work: relational database concepts, SQL queries, database connections, and data modeling.
+- Database work: relational database concepts, SQL queries, data modeling, and database connections.
 - Development practices: debugging, modular programming, unit testing, API testing, Git, and GitHub.
-🎯 Current Learning Goals
-- Improve my Python, C#, and JavaScript fundamentals.
-- Build more complete applications from planning through testing.
-- Strengthen backend development and database design skills.
-- Write cleaner, easier-to-maintain code.
-- Document my projects and development process more consistently.
-🎮 A Little Beyond Coding
-When I'm away from coding, I enjoy badminton, drawing, cooking, anime, manga, and Call of Duty Mobile.
-📊 GitHub Overview
-<div align="center"><img height="165" src="https://github-readme-stats.vercel.app/api?username=nikkolaiacosta&show_icons=true&hide_border=true&bg_color=0B1424&title_color=38BDF8&icon_color=38BDF8&text_color=D7E6F5&rank_icon=github" alt="GitHub statistics" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=nikkolaiacosta&layout=compact&hide_border=true&bg_color=0B1424&title_color=38BDF8&text_color=D7E6F5" alt="Most used languages" /></div><div align="center">Thanks for visiting my profile.
+Currently Learning
+- Improving Python, C#, and JavaScript fundamentals.
+- Building more complete applications from planning through testing.
+- Strengthening backend development and database design.
+- Writing cleaner, more maintainable code.
+- Documenting projects and development work more consistently.
+Beyond Coding
+I enjoy badminton, drawing, cooking, anime, manga, and Call of Duty Mobile.
+<div align="center">GitHub Profile · Browse All Repositories
 
 Still learning. Still building. Always improving.
 </div>
