@@ -1,269 +1,128 @@
-[README_profile_redesigned.md](https://github.com/user-attachments/files/36343307/README_profile_redesigned.md)
+[README_professional.md](https://github.com/user-attachments/files/36343363/README_professional.md)
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0B1424&height=135&section=header&text=NIKKOLAI%20ACOSTA&fontSize=36&fontColor=EAF6FF&fontAlignY=43&desc=INFORMATION%20SYSTEMS%20STUDENT%20%7C%20ASPIRING%20SOFTWARE%20DEVELOPER&descSize=13&descAlignY=72&descColor=38BDF8" width="100%" alt="Nikkolai Acosta — Information Systems Student" />
+# Nikkolai Acosta
 
-[![GitHub](https://img.shields.io/badge/GitHub-nikkolaiacosta-0B1424?style=for-the-badge&logo=github&logoColor=white)](https://github.com/nikkolaiacosta)
-[![Information Systems](https://img.shields.io/badge/COURSE-Information%20Systems-123C69?style=for-the-badge)](#about-me)
-[![Learning](https://img.shields.io/badge/FOCUS-Always%20Learning-0E7490?style=for-the-badge)](#currently-learning)
+### Information Systems Student · Aspiring Software Developer
 
-[About](#about-me) · [Tech Stack](#tech-stack) · [Projects](#featured-projects) · [Learning](#currently-learning)
+I build practical applications while continuously improving my programming, problem-solving, and software development skills.
+
+[![GitHub](https://img.shields.io/badge/GitHub-nikkolaiacosta-181717?style=flat-square&logo=github)](https://github.com/nikkolaiacosta)
+[![Focus](https://img.shields.io/badge/Focus-Application%20Development-2563EB?style=flat-square)](https://github.com/nikkolaiacosta?tab=repositories)
+[![Learning](https://img.shields.io/badge/Mindset-Always%20Learning-0F766E?style=flat-square)](https://github.com/nikkolaiacosta)
 
 </div>
 
 ---
 
-## About Me
-
-<table>
-<tr>
-<td width="62%" valign="top">
-
-Hi! I'm **Nikkolai Acosta**, an Information Systems student at **De La Salle–College of Saint Benilde**.
-
-I'm developing my skills in programming, application development, databases, and software design through coursework and hands-on projects. I enjoy learning how systems work, solving problems, and turning ideas into practical applications.
-
-My goal is to keep improving as a developer by learning new technologies and building projects that strengthen my technical skills.
-
-</td>
-<td width="38%" valign="top">
-
-**Quick Profile**
-
-- 🎓 Information Systems student
-- 💻 Aspiring software developer
-- 🧩 Interested in backend and application development
-- 🌱 Currently building my programming skills
-- 🎮 Call of Duty Mobile player
-
-</td>
-</tr>
-</table>
-
-**Outside of coding:** badminton · drawing · cooking · anime · manga · gaming
-
-## Tech Stack
-
-I have worked with or explored the technologies below through coursework and projects.
-
-<table>
-<tr>
-<td width="24%"><strong>Languages</strong></td>
-<td>
-<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
-<img src="https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=csharp&logoColor=white" />
-<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=111111" />
-<img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" />
-<img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" />
-<img src="https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=database&logoColor=white" />
-</td>
-</tr>
-<tr>
-<td><strong>Frameworks & Libraries</strong></td>
-<td>
-<img src="https://img.shields.io/badge/.NET-512BD4?style=flat-square&logo=dotnet&logoColor=white" />
-<img src="https://img.shields.io/badge/ASP.NET%20MVC-512BD4?style=flat-square&logo=dotnet&logoColor=white" />
-<img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" />
-<img src="https://img.shields.io/badge/Express-222222?style=flat-square&logo=express&logoColor=white" />
-<img src="https://img.shields.io/badge/Sequelize-52B0E7?style=flat-square&logo=sequelize&logoColor=white" />
-<img src="https://img.shields.io/badge/Tkinter-0B1424?style=flat-square" />
-<img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white" />
-<img src="https://img.shields.io/badge/Matplotlib-11557C?style=flat-square" />
-</td>
-</tr>
-<tr>
-<td><strong>Databases</strong></td>
-<td>
-<img src="https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white" />
-<img src="https://img.shields.io/badge/SQL%20Server-CC2927?style=flat-square&logo=microsoftsqlserver&logoColor=white" />
-</td>
-</tr>
-<tr>
-<td><strong>Tools & Testing</strong></td>
-<td>
-<img src="https://img.shields.io/badge/VS%20Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white" />
-<img src="https://img.shields.io/badge/Visual%20Studio-5C2D91?style=flat-square&logo=visualstudio&logoColor=white" />
-<img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" />
-<img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" />
-<img src="https://img.shields.io/badge/Pytest-0A9EDC?style=flat-square&logo=pytest&logoColor=white" />
-<img src="https://img.shields.io/badge/Bruno-F4AA41?style=flat-square" />
-</td>
-</tr>
-</table>
+## About
 
-## Featured Projects
+I'm an Information Systems student interested in software development, backend systems, databases, and building useful applications. Through academic and personal projects, I've been exploring different technologies and learning how to turn requirements into working solutions.
 
-A selection of academic, group, and learning projects. Project descriptions reflect the work and concepts explored; proposals are labelled separately.
+I value clear code, practical problem-solving, and steady improvement. I'm still developing my skills and use each project as an opportunity to learn, test ideas, and become a stronger developer.
 
-<table>
-<tr>
-<td width="50%" valign="top">
+- **Current direction:** Application and backend development
+- **Programming:** Python, C#, JavaScript, and SQL
+- **Development interests:** APIs, desktop applications, databases, and data structures
+- **Goal:** Build reliable projects and grow as a software developer
 
-### 01 · Numerical Root Finder
+## Technical Skills
 
-**Python · Tkinter · NumPy · Matplotlib · Pytest**
+| Area | Technologies and Tools |
+|---|---|
+| **Languages** | Python · C# · JavaScript · SQL · HTML · CSS |
+| **Backend & Frameworks** | Node.js · Express.js · ASP.NET MVC · Entity Framework Core |
+| **Databases & ORM** | SQLite · Microsoft SQL Server · Sequelize |
+| **Python Libraries** | Tkinter · NumPy · Matplotlib |
+| **Testing & API Tools** | Pytest · Bruno |
+| **Developer Tools** | Visual Studio · VS Code · Git · GitHub |
+| **Core Concepts** | Object-oriented programming · CRUD · REST APIs · Data structures · Database design |
 
-A desktop application that approximates roots of cubic equations using the **Bisection Method**.
+*Skills reflect technologies I've used or explored in coursework and projects; they are not a claim of professional-level expertise in every tool.*
 
-- Equation input and validation
-- Iterative root approximation and stopping criteria
-- Function graph and estimated root
-- Automated tests; 9 tests were reported passing
+## Selected Projects
 
-[Group 5 repository](https://github.com/basty123651/GROUP-5-FINALS)
+### 1. Numerical Root Finder
+**Python · Tkinter · NumPy · Matplotlib · Pytest**  
+A group desktop application that approximates roots of cubic equations using the Bisection Method.
 
-</td>
-<td width="50%" valign="top">
+- Implements an iterative numerical method with stopping criteria.
+- Validates equation inputs and displays the approximate root.
+- Visualizes the function and root with a graph.
+- Includes automated tests for the calculation logic.
 
-### 02 · Airport API
+**Repository:** [Group 5 – Numerical Root Finder](https://github.com/basty123651/GROUP-5-FINALS) · *Group project*
 
-**Node.js · Express.js · SQLite · dotenv · Bruno**
+### 2. E-Commerce System
+**C# · Data Structures · Unit Testing**  
+A coursework application exploring how data structures can support common e-commerce operations.
 
-An academic backend project focused on building an Airport API.
+- Product catalog and shopping cart components.
+- Queue-based order processing and stack-based return history.
+- Custom data structure implementations and test projects.
 
-- REST API routes and request handling
-- SQLite database integration
-- Environment configuration
-- Endpoint testing with Bruno
+**Repository:** [E-Commerce System](https://github.com/nikkolaiacosta/DSTALGO_Finals_2526_3T/tree/main/ECommerceSystem) · *Coursework repository*
 
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
+### 3. Course Enrollment System
+**C# · Object-Oriented Programming · Data Structures**  
+A console-based academic system concept for managing course enrollment and student rosters.
 
-### 03 · PapaMove
+- Custom ArrayList and Singly Linked List implementations.
+- Enrollment capacity and roster management.
+- Waitlist handling for courses at capacity.
 
-**Node.js · Express.js · Sequelize · SQLite · JWT**
+### 4. Airport API
+**Node.js · Express.js · SQLite · Bruno**  
+An academic backend project focused on building API endpoints and connecting an Express application to a database.
 
-A backend development project exploring server-side application structure and data management.
+- REST API structure and request/response handling.
+- SQLite database integration.
+- Environment configuration and endpoint testing with Bruno.
 
-- Backend routes and application logic
-- Sequelize models and SQLite storage
-- JWT authentication concepts
+### 5. PapaMove
+**Node.js · Express.js · Sequelize · SQLite · JWT**  
+A backend learning project exploring API organization, relational data models, and authentication concepts.
 
-</td>
-<td width="50%" valign="top">
+- Express routes and server-side structure.
+- Sequelize models with SQLite.
+- JWT-based authentication concepts.
 
-### 04 · Course Enrollment System
+### 6. ASP.NET MVC CRUD Application
+**C# · ASP.NET MVC · Entity Framework Core · SQL Server**  
+An academic web application project focused on database-backed CRUD operations.
 
-**C# · OOP · Data Structures**
+- Create, read, update, and delete workflows.
+- MVC structure and Entity Framework Core integration.
+- SQL Server connection and database configuration.
 
-An academic system focused on course enrollment and student roster management.
+### 7. InsureWise — Smart Insurance Quote System
+**Information Systems · Requirements Analysis · System Design**  
+A proposed system concept for calculating insurance estimates and comparing coverage options.
 
-- Custom `MyArrayList<T>` and `MyLinkedList<T>`
-- Course capacity and enrollment operations
-- Student roster and overflow waitlist
+- Proposed premium calculator and coverage comparison.
+- Focus on user requirements and application workflow.
 
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
+**Status:** Proposal / design concept, not a completed deployed application.
 
-### 05 · E-Commerce System
+## Current Learning Goals
 
-**C# · Custom Data Structures · Unit Testing**
+- Improve programming fundamentals, code quality, and debugging.
+- Build stronger skills in API and application development.
+- Practice database design and SQL.
+- Write maintainable code and more comprehensive tests.
+- Document projects clearly and consistently.
 
-A coursework project exploring data structures used in common e-commerce workflows.
+## Beyond Programming
 
-- Product catalog and shopping cart
-- Order processing queue
-- Return history stack
-- Custom data structures and tests
-
-[View project folder](https://github.com/nikkolaiacosta/DSTALGO_Finals_2526_3T/tree/main/ECommerceSystem)
-
-</td>
-<td width="50%" valign="top">
-
-### 06 · ASP.NET MVC CRUD Application
-
-**C# · ASP.NET MVC · Entity Framework Core · SQL Server**
-
-An academic web application exercise focused on database-backed CRUD operations.
-
-- Create, read, update, and delete workflows
-- MVC structure and database connectivity
-- Entity Framework Core and migrations
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### 07 · InsureWise — Smart Insurance Quote System
-
-**Information Systems · Requirements Analysis · Application Design**
-
-A proposed system concept for estimating insurance premiums and comparing coverage options.
-
-- Proposed premium calculator and quote generation
-- Proposed coverage comparison
-- Requirements and process planning
-
-<sub>Status: Proposal — not a completed deployed application.</sub>
-
-</td>
-<td width="50%" valign="top">
-
-### What These Projects Help Me Practice
-
-- Programming logic and problem-solving
-- Data structures and object-oriented programming
-- Backend APIs and database integration
-- Desktop and web application development
-- Testing, debugging, and project organization
-
-</td>
-</tr>
-</table>
-
-## Currently Learning
-
-<table>
-<tr>
-<td width="33%" valign="top">
-
-**Programming**
-
-- Python and C# fundamentals
-- JavaScript practice
-- Algorithms and problem-solving
-
-</td>
-<td width="33%" valign="top">
-
-**Application Development**
-
-- Backend and web development
-- API design and integration
-- Software architecture
-
-</td>
-<td width="33%" valign="top">
-
-**Data & Tools**
-
-- SQL and database design
-- Git and GitHub workflows
-- Testing and debugging
-
-</td>
-</tr>
-</table>
-
-## GitHub Overview
-
-<div align="center">
-
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=nikkolaiacosta&show_icons=true&hide_border=true&bg_color=0B1424&title_color=38BDF8&icon_color=38BDF8&text_color=D7E6F5" alt="GitHub statistics" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=nikkolaiacosta&layout=compact&hide_border=true&bg_color=0B1424&title_color=38BDF8&text_color=D7E6F5" alt="Most used languages" />
-
-</div>
+Outside development, I enjoy **badminton, cooking, drawing, anime, manga, and gaming**. These interests help me maintain a balance between studying, building projects, and personal time.
 
 ---
 
 <div align="center">
 
-**Always learning. Always building. Always improving.**
+**Thanks for visiting my profile.**  
+I'm learning, building, and improving one project at a time.
+
+[Explore my repositories](https://github.com/nikkolaiacosta?tab=repositories)
 
 </div>
